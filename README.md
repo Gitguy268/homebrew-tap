@@ -31,6 +31,7 @@ Every formula builds from the tagged source on GitHub; there are no prebuilt bot
 
 | Formula | Command | What it is | Platforms (tested on macOS) |
 |---|---|---|---|
+| [easyarti](https://github.com/Gitguy268/easyarti) | `easyarti` | Start a local Tor proxy with Arti and verify the connection | macOS, Linux |
 | [pakket](https://github.com/Gitguy268/pakket) | `pakket` | Terminal archiver: 7z, zip, rar, dmg, tar, zstd, age and more, with a TUI | macOS, Linux |
 | [needle-player](https://github.com/Gitguy268/needle) | `needle` | Terminal music player: TUI, inline mode, daemon, JSON lines | macOS, Linux |
 | [skyhold](https://github.com/Gitguy268/skyhold) | `skyhold` | Back up to any cloud through rclone with an age-encrypted vault | macOS, Linux |
