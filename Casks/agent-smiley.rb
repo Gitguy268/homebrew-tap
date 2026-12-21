@@ -1,6 +1,6 @@
 cask "agent-smiley" do
-  version "0.1.0"
-  sha256 "b95086efaa6aa258ac634aeb594f6c1133a5770ab4952892726884a813adc667"
+  version "0.2.0"
+  sha256 "da6f0660c446e4baa81b85159539a15d5d26eb3f09013f40d8b1cb831555fb4c"
 
   url "https://github.com/Gitguy268/agent-smiley/releases/download/v#{version}/AgentSmiley-#{version}-macos-arm64.zip"
   name "Agent Smiley"
