@@ -51,6 +51,7 @@ Every formula builds from the tagged source on GitHub; there are no prebuilt bot
 
 | Cask | What it is | Platforms |
 |---|---|---|
+| [agent-smiley](https://github.com/Gitguy268/agent-smiley) | Agent Smiley, a floating smiley that shows whether Claude Code, Codex and opencode are working, waiting on you or done (`brew install --cask gitguy268/tap/agent-smiley`). It is not signed by Apple; the cask clears the quarantine flag | macOS (Apple silicon) |
 | [lvw-bench-app](https://github.com/Gitguy268/LvW-bench) | LvW-bench desktop app (`brew install --cask gitguy268/tap/lvw-bench-app`). It is not signed by Apple; the cask clears the quarantine flag | macOS |
 | [linkclean](https://github.com/Gitguy268/linkclean) | LinkClean, a menu bar app that strips tracking parameters from every link you copy (`brew install --cask gitguy268/tap/linkclean`). It is not signed by Apple; the cask clears the quarantine flag | macOS (Apple silicon) |
 
