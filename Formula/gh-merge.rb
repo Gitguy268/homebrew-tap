@@ -1,8 +1,8 @@
 class GhMerge < Formula
   desc "Merge every open pull request GitHub can merge, in one repo or all of them"
   homepage "https://github.com/Gitguy268/gh-merge"
-  url "https://github.com/Gitguy268/gh-merge/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "fe4f074ea84bf7b2d7fed0fe94a55b64b31e1040c160e60af150823a9ee66e3a"
+  url "https://github.com/Gitguy268/gh-merge/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "222b9e6df76ac9893ffad05bd30bf4c93dd9fef1477be272de71e489e97344d1"
   license "MIT"
   head "https://github.com/Gitguy268/gh-merge.git", branch: "main"
 
