@@ -55,6 +55,7 @@ Every formula builds from the tagged source on GitHub; there are no prebuilt bot
 | [lvw-bench-app](https://github.com/Gitguy268/LvW-bench) | LvW-bench desktop app (`brew install --cask gitguy268/tap/lvw-bench-app`). It is not signed by Apple; the cask clears the quarantine flag | macOS |
 | [linkclean](https://github.com/Gitguy268/linkclean) | LinkClean, a menu bar app that strips tracking parameters from every link you copy (`brew install --cask gitguy268/tap/linkclean`). It is not signed by Apple; the cask clears the quarantine flag | macOS (Apple silicon) |
 | [kennel](https://github.com/Gitguy268/kennel) | Kennel, virtual machines without the setup: pick a system and it installs and runs (`brew install --cask gitguy268/tap/kennel`). It is not signed by Apple; the cask clears the quarantine flag | macOS 15 or newer (Apple silicon) |
+| [tinydroid](https://github.com/Gitguy268/tinydroid) | Tinydroid for Mac, runs Android apps without a virtual machine; an unofficial fork, free for noncommercial use (`brew install --cask gitguy268/tap/tinydroid`). It is not signed by Apple; the cask clears the quarantine flag | macOS 12 or newer |
 
 `needle-player`, `superfile-plus` and `container-here` have different names from the projects in homebrew-core (`needle`, `superfile`, `container`), and conflict with them, because they install the same commands.
 
